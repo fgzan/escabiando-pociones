@@ -1,5 +1,132 @@
 [
   {
+    "slug": "2026-11-30",
+    "date": "2026-11-30",
+    "week_start": "2026-11-30",
+    "week_end": "2026-12-06",
+    "generated_at": "2026-12-01T01:48:25.259794+00:00",
+    "source": "RAWG (rawg.io)",
+    "games": [
+      {
+        "name": "Beautiful Light",
+        "released": "2026-12-01",
+        "platforms": [
+          "PC"
+        ],
+        "cover": "https://media.rawg.io/media/screenshots/3c5/3c511506ba31902bbdcbf963219ef77c.jpg",
+        "rawg_url": "https://rawg.io/games/beautiful-light",
+        "genres": [
+          "Shooter",
+          "Strategy",
+          "Indie"
+        ],
+        "developers": [],
+        "metacritic": null,
+        "description": "Beautiful Light es un «shooter» de extracción táctico en primera persona PvPvPvE en el que 6 escuadrones de 3 operadores tienen la misión de entrar, asegurar y extraer un artefacto en un entorno hostil y aterrador. Enfréntate a otros operadores y a anomalías controladas por jugadores, pero ten cuidado: los errores pueden poner en riesgo tu vida y tu equipo.",
+        "screenshots": [
+          "https://media.rawg.io/media/screenshots/3c5/3c511506ba31902bbdcbf963219ef77c.jpg"
+        ]
+      },
+      {
+        "name": "SOMBRAS: negative frames",
+        "released": "2026-12-02",
+        "platforms": [
+          "PC"
+        ],
+        "cover": "https://media.rawg.io/media/screenshots/c27/c27aaf1ec5a4156cf93b906f29bb34a3.jpg",
+        "rawg_url": "https://rawg.io/games/sombras-negative-frames",
+        "genres": [],
+        "developers": [
+          "Maboroshi Artworks"
+        ],
+        "metacritic": null,
+        "description": "«SOMBRAS: negative frames» es un juego narrativo nostálgico con ligeros elementos de terror y un atractivo sistema de fotografía que explora temas como la juventud, el arte, la identidad mixta y las dinámicas familiares disfuncionales.\nShiomi Alterio, una estudiante de fotografía hispanojaponesa, vive con su padre en un pintoresco pueblo japonés tras el reciente divorcio de sus padres, lejos de la vida en Europa que se vio obligada a dejar atrás.\n\nUna noche, Shiomi se ve atrapada en una dimensión oscura formada por calles conocidas...",
+        "screenshots": [
+          "https://media.rawg.io/media/screenshots/d5f/d5f5bdc4358cc9d6706873a019d40b27.jpg",
+          "https://media.rawg.io/media/screenshots/de1/de1935518131580a8e965bc5d69b1f86.jpg",
+          "https://media.rawg.io/media/screenshots/591/59160b65054da9b155bd24f6feb03252.jpg",
+          "https://media.rawg.io/media/screenshots/161/16122471bef4595bb813407c5341f842.jpg",
+          "https://media.rawg.io/media/screenshots/a1b/a1b36dccc4b94b8be5b6af6e7f922f98.jpg",
+          "https://media.rawg.io/media/screenshots/c2e/c2ebfbc8c338a874211d336c0919f118.jpg"
+        ]
+      },
+      {
+        "name": "Thief: The Dark Project Remastered",
+        "released": "2026-12-02",
+        "platforms": [
+          "PC"
+        ],
+        "cover": "https://media.rawg.io/media/screenshots/4c9/4c97ab19daed5334875e4af1b10d5732.jpg",
+        "rawg_url": "https://rawg.io/games/thief-the-dark-project-remastered",
+        "genres": [],
+        "developers": [
+          "Nightdive Studios"
+        ],
+        "metacritic": null,
+        "description": "En Thief: The Dark Project Remastered, Nightdive Studios recupera el pionero juego de sigilo en 3D de Looking Glass Studios. Descrito por sus desarrolladores como un «juego de sigilo en primera persona», este título de 1998 desafió las normas con su mecánica de juego no confrontativa en una época en la que la mayoría de los juegos en primera persona daban prioridad al combate. Thief fue el primer juego de sigilo que utilizó la luz y el sonido como mecánicas de juego para ayudarte a esconderte de los personajes y acercarte a ellos sigilosamente, en lugar de simplemente atacarlos…",
+        "screenshots": [
+          "https://media.rawg.io/media/screenshots/5ff/5ffaaa8152315521faef0719e05b9b23.jpg",
+          "https://media.rawg.io/media/screenshots/d53/d5322a01d1aea14ffa5fccbdb1220cbd.jpg",
+          "https://media.rawg.io/media/screenshots/c0b/c0bcf42e5579712341ede5042ebbfac0.jpg",
+          "https://media.rawg.io/media/screenshots/c02/c027287a7b4fcf046ece35983de90d15.jpg",
+          "https://media.rawg.io/media/screenshots/5c2/5c22c51da5d4fd87a1a75f765a3a2360.jpg",
+          "https://media.rawg.io/media/screenshots/d10/d10c073666a2b39da795fef7b4ebe153.jpg"
+        ]
+      },
+      {
+        "name": "Rayman Legends Retold",
+        "released": "2026-12-03",
+        "platforms": [
+          "PC",
+          "PlayStation 5",
+          "Xbox Series S/X"
+        ],
+        "cover": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg",
+        "rawg_url": "https://rawg.io/games/rayman-legends-retold",
+        "genres": [
+          "Platformer"
+        ],
+        "developers": [
+          "Ubisoft Montpellier",
+          "Ubisoft Milan"
+        ],
+        "metacritic": null,
+        "description": "Rayman Legends Retold reinventa el querido juego de plataformas con impresionantes gráficos en 3D, un mundo completamente nuevo, Kung Foot y la legendaria diversión del modo cooperativo.",
+        "screenshots": [
+          "https://media.rawg.io/media/screenshots/3f3/3f3de84c57189243164a050f7271fb01.jpg",
+          "https://media.rawg.io/media/screenshots/621/621936976214d8ee85cdceda70065541.jpg",
+          "https://media.rawg.io/media/screenshots/3c6/3c6655e5fa82e245a9f0be20d8d7ac89.jpg"
+        ]
+      },
+      {
+        "name": "Cronos: Lazarus",
+        "released": "2026-12-03",
+        "platforms": [
+          "PC",
+          "PlayStation 5",
+          "Xbox Series S/X"
+        ],
+        "cover": "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg",
+        "rawg_url": "https://rawg.io/games/cronos-lazarus",
+        "genres": [
+          "Action",
+          "Adventure"
+        ],
+        "developers": [
+          "Bloober Team"
+        ],
+        "metacritic": null,
+        "description": "Cronos: Lazarus es un nuevo capítulo brutal de la historia de Cronos: The New Dawn. Ponte en la piel del Guardián y experimenta un estilo de combate más rápido y agresivo mientras luchas por completar una misión que el Colectivo nunca debe descubrir.",
+        "screenshots": [
+          "https://media.rawg.io/media/screenshots/298/29860f2aba9dbad985e04dd64f2cb855.jpg",
+          "https://media.rawg.io/media/screenshots/d44/d448d589f2c3e5fc109d5bc28446f750.jpg",
+          "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg"
+        ]
+      }
+    ],
+    "fetch_error": null
+  },
+  {
     "slug": "2026-11-23",
     "date": "2026-11-23",
     "week_start": "2026-11-23",
