@@ -1,0 +1,60 @@
+{
+  "slug": "2026-12-14",
+  "date": "2026-12-14",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "generated_at": "2026-12-15T09:59:04.985946+00:00",
+  "source": "RAWG (rawg.io)",
+  "games": [
+    {
+      "name": "Sanitarium Enhanced",
+      "released": "2026-12-14",
+      "platforms": [
+        "PC"
+      ],
+      "cover": "https://media.rawg.io/media/screenshots/c1d/c1d14ef245bd9a4a83a96ff90e1986e7.jpg",
+      "rawg_url": "https://rawg.io/games/sanitarium-enhanced",
+      "genres": [],
+      "developers": [
+        "QUByte Game Studio"
+      ],
+      "metacritic": null,
+      "description": "Sanitarium™ Enhanced es una edición actualizada de la célebre aventura de terror psicológico Sanitarium, desarrollada originalmente por DreamForge Intertainment. Lanzado por primera vez en 1998 para PC y nombrado Juego de aventuras del año, este juego de terror «point-and-click» atemporal cuenta ahora, por primera vez, con compatibilidad total con mandos, mejoras en la calidad de vida y materiales adicionales nunca vistos antes.\n\nTe despiertas desfigurado y con amnesia en un manicomio en ruinas, sin recordar quién eres ni cómo has llegado...",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/000/00061fb55fa9cd49947d85f479451410.jpg",
+        "https://media.rawg.io/media/screenshots/57c/57c50e30c7d2d15bde1eafe995e67393.jpg",
+        "https://media.rawg.io/media/screenshots/750/750e7c14e5d5b4b68251cb2a6e217275.jpg",
+        "https://media.rawg.io/media/screenshots/0b8/0b8028f2c0e0c84a6e1384988a563dd0.jpg",
+        "https://media.rawg.io/media/screenshots/651/651898fb0a8b097c9b41d84e85c20de7.jpg",
+        "https://media.rawg.io/media/screenshots/b72/b72aebdae61891bc739bf31a11560a1e.jpg"
+      ]
+    },
+    {
+      "name": "They Come in Fives",
+      "released": "2026-12-16",
+      "platforms": [
+        "PC"
+      ],
+      "cover": "https://media.rawg.io/media/games/69f/69f16f2f13fdb39e5efba2fc5528d026.jpg",
+      "rawg_url": "https://rawg.io/games/they-come-in-fives",
+      "genres": [
+        "Strategy",
+        "Card"
+      ],
+      "developers": [
+        "FromZero_"
+      ],
+      "metacritic": null,
+      "description": "They Come in Fives es un juego de cartas coleccionables con una historia muy elaborada y una atmósfera oscura, ligeramente inspirada en el terror, ambientado en un mundo donde las leyendas urbanas se convierten en pactos diabólicos.\nEres la Parca y trabajas para Lucifer. Las almas descienden, los cuerpos se quedan para luchar por ti. Con cada llamada a la que respondes, vas formando un ejército de agentes con el objetivo de derrocar al jefe y apoderarte de su trono.\nElige tu descenso\nEn la Tierra, explorarás mitos modernos y leyendas urbanas: descubrirás experimentos gubernamentales...",
+      "screenshots": [
+        "https://media.rawg.io/media/screenshots/dc6/dc6f373dbb575570eca6015a164a7af2.jpg",
+        "https://media.rawg.io/media/screenshots/12a/12acce5f5b2b3dc0a859d7f3a4cdd4d2.jpg",
+        "https://media.rawg.io/media/screenshots/83b/83bece0f01eecec2a042bceef4ede30c.jpg",
+        "https://media.rawg.io/media/screenshots/df2/df251802cf4ba7ace3b7679ac4f0f3e9.jpg",
+        "https://media.rawg.io/media/screenshots/401/4014d942a1d26573b1f3685f04e33cfe.jpg",
+        "https://media.rawg.io/media/screenshots/41a/41acb18e5d8fe7cd8cbd93a8cb948601.jpg"
+      ]
+    }
+  ],
+  "fetch_error": null
+}
